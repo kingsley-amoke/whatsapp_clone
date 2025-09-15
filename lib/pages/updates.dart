@@ -1,6 +1,5 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:tut/widgets/add_status.dart';
 import 'package:tut/widgets/search_bar.dart';
 import 'package:tut/widgets/status_scroll_view.dart';
 
@@ -76,15 +75,7 @@ class Updates extends StatelessWidget {
               ],
             ),
             const SizedBox(height: 10),
-            SizedBox(
-              height: 165,
-              child: Row(
-                children: [
-                  AddStatusWidget(),
-                  Expanded(child: StatusScrollView()),
-                ],
-              ),
-            ),
+            SizedBox(height: 165, child: StatusScrollView()),
             const SizedBox(height: 20),
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
